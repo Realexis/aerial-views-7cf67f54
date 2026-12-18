@@ -80,7 +80,7 @@
         img(d.prev.close, b.name + ' ' + d.prev.v) +
         '<div class="over">' + img(cur.close, b.name + ' ' + cur.L) + '</div>' +
         '<div class="handle" role="slider" tabindex="0" aria-label="Compare" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">' + ICON.grip + '</div></div>' +
-      '<div class="ends"><span>' + d.prev.v + '</span><span>' + cur.L + '</span></div></section>';
+      '<div class="ends"><span>' + d.prev.v + '</span><span>v04 ' + cur.L + '</span></div></section>';
   }
 
   /* drag to compare; a plain click opens the side that was clicked */
