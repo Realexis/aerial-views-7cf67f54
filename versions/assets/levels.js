@@ -1,4 +1,4 @@
-// written by 09_leigh_feedback/_tools/build_site_v04d.py
+// written by 09_leigh_feedback/_tools/build_site_v04e.py
 window.LEVELS = {
  "williams-residence": {
   "prev": {
@@ -18,17 +18,17 @@ window.LEVELS = {
    {
     "L": "A",
     "photo": {
-     "src": "images/01_WR_v04dA_photo_full.jpg",
+     "src": "images/01_WR_v04eA_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/01_WR_v04dA_photo_close.jpg",
+     "src": "images/01_WR_v04eA_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/01_WR_v04dA_alone.jpg",
+     "src": "images/01_WR_v04eA_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -36,17 +36,17 @@ window.LEVELS = {
    {
     "L": "B",
     "photo": {
-     "src": "images/01_WR_v04dB_photo_full.jpg",
+     "src": "images/01_WR_v04eB_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/01_WR_v04dB_photo_close.jpg",
+     "src": "images/01_WR_v04eB_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/01_WR_v04dB_alone.jpg",
+     "src": "images/01_WR_v04eB_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -54,17 +54,17 @@ window.LEVELS = {
    {
     "L": "C",
     "photo": {
-     "src": "images/01_WR_v04dC_photo_full.jpg",
+     "src": "images/01_WR_v04eC_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/01_WR_v04dC_photo_close.jpg",
+     "src": "images/01_WR_v04eC_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/01_WR_v04dC_alone.jpg",
+     "src": "images/01_WR_v04eC_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -89,17 +89,17 @@ window.LEVELS = {
    {
     "L": "A",
     "photo": {
-     "src": "images/02_SBC_v04dA_photo_full.jpg",
+     "src": "images/02_SBC_v04eA_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/02_SBC_v04dA_photo_close.jpg",
+     "src": "images/02_SBC_v04eA_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/02_SBC_v04dA_alone.jpg",
+     "src": "images/02_SBC_v04eA_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -107,17 +107,17 @@ window.LEVELS = {
    {
     "L": "B",
     "photo": {
-     "src": "images/02_SBC_v04dB_photo_full.jpg",
+     "src": "images/02_SBC_v04eB_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/02_SBC_v04dB_photo_close.jpg",
+     "src": "images/02_SBC_v04eB_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/02_SBC_v04dB_alone.jpg",
+     "src": "images/02_SBC_v04eB_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -125,17 +125,17 @@ window.LEVELS = {
    {
     "L": "C",
     "photo": {
-     "src": "images/02_SBC_v04dC_photo_full.jpg",
+     "src": "images/02_SBC_v04eC_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/02_SBC_v04dC_photo_close.jpg",
+     "src": "images/02_SBC_v04eC_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/02_SBC_v04dC_alone.jpg",
+     "src": "images/02_SBC_v04eC_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -160,17 +160,17 @@ window.LEVELS = {
    {
     "L": "A",
     "photo": {
-     "src": "images/03_FAME_v04dA_photo_full.jpg",
+     "src": "images/03_FAME_v04eA_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/03_FAME_v04dA_photo_close.jpg",
+     "src": "images/03_FAME_v04eA_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/03_FAME_v04dA_alone.jpg",
+     "src": "images/03_FAME_v04eA_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -178,17 +178,17 @@ window.LEVELS = {
    {
     "L": "B",
     "photo": {
-     "src": "images/03_FAME_v04dB_photo_full.jpg",
+     "src": "images/03_FAME_v04eB_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/03_FAME_v04dB_photo_close.jpg",
+     "src": "images/03_FAME_v04eB_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/03_FAME_v04dB_alone.jpg",
+     "src": "images/03_FAME_v04eB_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -196,17 +196,17 @@ window.LEVELS = {
    {
     "L": "C",
     "photo": {
-     "src": "images/03_FAME_v04dC_photo_full.jpg",
+     "src": "images/03_FAME_v04eC_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/03_FAME_v04dC_photo_close.jpg",
+     "src": "images/03_FAME_v04eC_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/03_FAME_v04dC_alone.jpg",
+     "src": "images/03_FAME_v04eC_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -231,17 +231,17 @@ window.LEVELS = {
    {
     "L": "A",
     "photo": {
-     "src": "images/04_GSM_v04dA_photo_full.jpg",
+     "src": "images/04_GSM_v04eA_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/04_GSM_v04dA_photo_close.jpg",
+     "src": "images/04_GSM_v04eA_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/04_GSM_v04dA_alone.jpg",
+     "src": "images/04_GSM_v04eA_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -249,17 +249,17 @@ window.LEVELS = {
    {
     "L": "B",
     "photo": {
-     "src": "images/04_GSM_v04dB_photo_full.jpg",
+     "src": "images/04_GSM_v04eB_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/04_GSM_v04dB_photo_close.jpg",
+     "src": "images/04_GSM_v04eB_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/04_GSM_v04dB_alone.jpg",
+     "src": "images/04_GSM_v04eB_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -267,17 +267,17 @@ window.LEVELS = {
    {
     "L": "C",
     "photo": {
-     "src": "images/04_GSM_v04dC_photo_full.jpg",
+     "src": "images/04_GSM_v04eC_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/04_GSM_v04dC_photo_close.jpg",
+     "src": "images/04_GSM_v04eC_photo_close.jpg",
      "w": 1600,
      "h": 900
     },
     "alone": {
-     "src": "images/04_GSM_v04dC_alone.jpg",
+     "src": "images/04_GSM_v04eC_alone.jpg",
      "w": 2688,
      "h": 1512
     }
@@ -302,17 +302,17 @@ window.LEVELS = {
    {
     "L": "A",
     "photo": {
-     "src": "images/05_PDR_v04dA_photo_full.jpg",
+     "src": "images/05_PDR_v04eA_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/05_PDR_v04dA_photo_close.jpg",
+     "src": "images/05_PDR_v04eA_photo_close.jpg",
      "w": 2400,
      "h": 920
     },
     "alone": {
-     "src": "images/05_PDR_v04dA_alone.jpg",
+     "src": "images/05_PDR_v04eA_alone.jpg",
      "w": 3200,
      "h": 1800
     }
@@ -320,17 +320,17 @@ window.LEVELS = {
    {
     "L": "B",
     "photo": {
-     "src": "images/05_PDR_v04dB_photo_full.jpg",
+     "src": "images/05_PDR_v04eB_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/05_PDR_v04dB_photo_close.jpg",
+     "src": "images/05_PDR_v04eB_photo_close.jpg",
      "w": 2400,
      "h": 920
     },
     "alone": {
-     "src": "images/05_PDR_v04dB_alone.jpg",
+     "src": "images/05_PDR_v04eB_alone.jpg",
      "w": 3200,
      "h": 1800
     }
@@ -338,17 +338,17 @@ window.LEVELS = {
    {
     "L": "C",
     "photo": {
-     "src": "images/05_PDR_v04dC_photo_full.jpg",
+     "src": "images/05_PDR_v04eC_photo_full.jpg",
      "w": 3200,
      "h": 1800
     },
     "close": {
-     "src": "images/05_PDR_v04dC_photo_close.jpg",
+     "src": "images/05_PDR_v04eC_photo_close.jpg",
      "w": 2400,
      "h": 920
     },
     "alone": {
-     "src": "images/05_PDR_v04dC_alone.jpg",
+     "src": "images/05_PDR_v04eC_alone.jpg",
      "w": 3200,
      "h": 1800
     }
